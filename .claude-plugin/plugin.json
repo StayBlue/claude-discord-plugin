@@ -1,0 +1,6 @@
+{
+  "name": "discord",
+  "description": "Discord channel for Claude Code messaging bridge with built-in access control.",
+  "version": "0.0.1",
+  "keywords": ["discord", "messaging", "channel", "mcp"]
+}

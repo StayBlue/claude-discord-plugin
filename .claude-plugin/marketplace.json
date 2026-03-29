@@ -1,0 +1,16 @@
+{
+  "name": "discord",
+  "description": "Discord messaging bridge for Claude Code with built-in access control",
+  "owner": {
+    "name": "StayBlue",
+    "email": "blue@spook.rip"
+  },
+  "plugins": [
+    {
+      "name": "discord",
+      "description": "Discord messaging bridge for Claude Code with built-in access control.",
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}
